@@ -1,6 +1,6 @@
-const validEmail = 'erdem.guntay@wit.com.tr'
-const validPassword = 'Guclu.Sifre123'
-const invalidEmail = 'erdem@wit'
+const validEmail = 'test.user@example.com'
+const validPassword = 'TestPassword123!'
+const invalidEmail = 'test@invalid'
 const invalidPassword = '1234'
 
 const emailErrorMessage = 'Lütfen geçerli bir email adresi girin.'
